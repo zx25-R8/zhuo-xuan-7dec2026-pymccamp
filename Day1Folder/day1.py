@@ -12,10 +12,14 @@ print("hello world")
 print("my name is goh zhuo xuan")
 print("i am 13 years old")
 print("i attend yishun town secondary school (YTSS)")
-print("if i had 2k dollars, i would just save it up and use it to invest in shares in the market")
+print("if i had 2k dollars, i would save it")
 ########################################################################
 # Task 3:
 
+animal1 = "TIGER"
+animal2 = "ZEBRA"
+animal3 = "monke"
+print((animal1) , (animal2) , (animal3))
 
 
 ########################################################################
