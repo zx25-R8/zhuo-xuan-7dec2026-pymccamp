@@ -27,7 +27,7 @@ print("if i had 2k dollars, i would just save it up and use it to invest in shar
 # Task 5:
 
 
-
+  
 ########################################################################
 # Task 6:
 
