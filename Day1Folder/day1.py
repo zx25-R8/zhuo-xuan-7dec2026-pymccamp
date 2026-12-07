@@ -5,11 +5,11 @@ print("hello world")
 ########################################################################
 # Task 1:
 
-print("hello, my name is goh zhuo xuan, i am 13 years old, i attend yishun town secondary school (YTSS) and if i had 2k dollars, i would just save it up and use it to invest in shares in the market")
-########################################################################
+ ########################################################################
 # Task 2:
 
 
+print("hello, my name is goh zhuo xuan, i am 13 years old, i attend yishun town secondary school (YTSS) and if i had 2k dollars, i would just save it up and use it to invest in shares in the market")
 
 ########################################################################
 # Task 3:
