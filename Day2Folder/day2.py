@@ -14,7 +14,8 @@ print("hello from day2")
 # Task 2:
 
 str = "ADAM"
-    
+for i in range(1):
+    print i
 
 ########################################################################
 # Task 3:
