@@ -24,7 +24,7 @@ print("hello from day2")
 # Task 3:
 
 num = 0
-for number in range(9):
+for num in range(10):
     print(num)
 
 ########################################################################
