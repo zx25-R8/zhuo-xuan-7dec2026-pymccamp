@@ -24,8 +24,8 @@ print("hello from day2")
 # Task 3:
 # for i in range(1,9):
 #     print(i+1)
-for i in range(2,20,2):
-    print (i)
+# for i in range(2,20,2):
+#     print (i)
 ########################################################################
 # Task 4:
 
