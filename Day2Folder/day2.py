@@ -38,12 +38,12 @@ print("hello from day2")
 
 # for count in range(2, 101, 2):
 #     print(count)
-for count in range(5, 33):
-    print(count)
+# for count in range(5, 33):
+#     print(count)
 ########################################################################
 # Task 6:
 
-
+for count in range(51, 0, -1)
 
 ########################################################################
 # Additional exercises:
