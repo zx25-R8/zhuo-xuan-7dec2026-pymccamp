@@ -15,7 +15,7 @@ print("hello from day2")
 
 str = "ADAM"
 for i in str:
-    print (i)
+    print 
 
 print("who is the best??!?")
 print("ADAM!!")
