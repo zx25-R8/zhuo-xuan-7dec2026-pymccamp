@@ -37,7 +37,7 @@ print("hello from day2")
 # Task 5:
 
 for count in range(2, 101, 2):
-    
+    print(count)
 
 ########################################################################
 # Task 6:
