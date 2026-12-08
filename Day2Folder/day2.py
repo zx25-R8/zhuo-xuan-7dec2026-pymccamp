@@ -13,7 +13,7 @@ print("hello from day2")
 ########################################################################
 # Task 2:
 
-str = "ADAM"
+str = "A""D""A""M"
 for i in str:
     print (("Give me a ") + (i))
 
