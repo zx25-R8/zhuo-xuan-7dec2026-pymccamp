@@ -23,7 +23,7 @@ print("hello from day2")
 ########################################################################
 # Task 3:
 
-num = 0
+num = 9
 for number in range(num):
     print(num)
 
