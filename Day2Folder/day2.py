@@ -25,7 +25,7 @@ print("hello from day2")
 
 number = 0
 for number in range(5):
-    
+    print(counter)
 
 ########################################################################
 # Task 4:
